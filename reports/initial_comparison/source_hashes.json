@@ -1,0 +1,8 @@
+{
+  "slv_research\\__init__.py": "ea5ca62d98985fce12062fd7a6dbd7291552b4a4fa0f1ef380a7079d09b7ece5",
+  "slv_research\\__main__.py": "f410cf7ab13913616c1ece0741531d77deed17951e7f855fb302125377f6ad9b",
+  "slv_research\\data.py": "ab6f5efe13fe767e5adde715b712de14ff437dc7175406e6a4829911055e574a",
+  "slv_research\\evaluation.py": "ca6abaf5934f4bdf865990c81ca8d4164c660e185603e4cbb8210b186249b8d8",
+  "slv_research\\experiment.py": "8a73064892a55a15bc24c843b6b84cd4fbf165c336c8f812f1a00a9b409db06d",
+  "slv_research\\models.py": "6d3a263feae63a49e3ce83e6ef5220d41f26fd71caf17207dbc285a5227019bd"
+}

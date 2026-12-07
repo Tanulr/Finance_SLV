@@ -1,0 +1,25 @@
+.venv/
+.cache/
+.tmp/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Downloaded/derived market data and complete local experiment runs.
+/data/*
+!/data/README.md
+/results/
+
+# Upload bundles, packaging metadata, credentials, and editor/OS files.
+/dist/
+*.egg-info/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

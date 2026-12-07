@@ -1,0 +1,53 @@
+{
+  "name": "slv_initial_experiment",
+  "tickers": [
+    "SLV",
+    "GLD",
+    "SPY",
+    "UUP"
+  ],
+  "start": "2006-04-28",
+  "end_exclusive": "2026-12-04",
+  "validation_start": "2017-01-01",
+  "diagnostic_start": "2020-01-01",
+  "lockbox_start": "2024-01-01",
+  "horizons": [
+    1,
+    5
+  ],
+  "feature_sets": [
+    "slv",
+    "cross_asset"
+  ],
+  "models": [
+    "zero",
+    "historical_mean",
+    "momentum",
+    "ar_ridge",
+    "ridge",
+    "boosted_trees",
+    "mlp",
+    "lstm"
+  ],
+  "sequence_length": 20,
+  "seeds": [
+    7,
+    23
+  ],
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 256,
+  "device": "auto",
+  "one_way_cost_bps": 5.0,
+  "cost_sensitivity_bps": [
+    0.0,
+    5.0,
+    10.0,
+    25.0
+  ],
+  "signal_threshold": 0.0,
+  "cash_return": 0.0,
+  "annualization_days": 252,
+  "bootstrap_repetitions": 400,
+  "bootstrap_block_length": 20
+}

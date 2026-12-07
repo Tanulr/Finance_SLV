@@ -1,0 +1,38 @@
+{
+  "downloaded_utc": "2026-12-05T02:42:25.451530+00:00",
+  "source": "Yahoo Finance via yfinance",
+  "yfinance_version": "1.8.0",
+  "start": "2006-04-28",
+  "end_exclusive": "2026-12-04",
+  "auto_adjust": false,
+  "files": {
+    "SLV": {
+      "path": "data\\raw\\SLV.csv",
+      "rows": 5183,
+      "first_date": "2006-04-28",
+      "last_date": "2026-12-03",
+      "sha256": "9e45737d86176084e006c3fa433f923584802646832384c96017780c3f01e373"
+    },
+    "GLD": {
+      "path": "data\\raw\\GLD.csv",
+      "rows": 5183,
+      "first_date": "2006-04-28",
+      "last_date": "2026-12-03",
+      "sha256": "4a8ab55599efdd6e6dc11872dd6b80173b9f3a89e243bf9f86d90d44a88ca965"
+    },
+    "SPY": {
+      "path": "data\\raw\\SPY.csv",
+      "rows": 5183,
+      "first_date": "2006-04-28",
+      "last_date": "2026-12-03",
+      "sha256": "2dc170ee6ac726d2d5078cdf90abaf5e0dcf244fdeaf9f093737b3d406046ca4"
+    },
+    "UUP": {
+      "path": "data\\raw\\UUP.csv",
+      "rows": 4973,
+      "first_date": "2007-03-01",
+      "last_date": "2026-12-03",
+      "sha256": "6e0d7b61dd1bb74a669d745987c33c23c868118d5e1c0b1e3bd48c4b96c6a933"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name: Research integrity tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install pinned core dependencies in local environment
+        run: |
+          mkdir -p .tmp .cache/pip
+          export TMPDIR="$PWD/.tmp" PIP_CACHE_DIR="$PWD/.cache/pip"
+          python -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt -c constraints.txt
+      - name: Test without market-data downloads or GPU training
+        run: .venv/bin/python scripts/project.py test

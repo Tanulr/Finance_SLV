@@ -1,0 +1,1232 @@
+{
+  "h1_cross_asset_boosted_trees": {
+    "chosen": {
+      "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.00012040158232329352
+      },
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=15, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.00012537532999243702
+      }
+    ],
+    "elapsed_seconds": 1.8354861000552773,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_cross_asset_lstm": {
+    "chosen": {
+      "parameters": {
+        "hidden": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 2,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0001168562460620261,
+        "best_epochs": [
+          7,
+          10
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011342765988901454,
+        "best_epochs": [
+          4,
+          1
+        ]
+      }
+    ],
+    "elapsed_seconds": 9.954632899956778,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_cross_asset_mlp": {
+    "chosen": {
+      "parameters": {
+        "hidden": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 6,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011414730671789226,
+        "best_epochs": [
+          10,
+          5
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011392110877478773,
+        "best_epochs": [
+          10,
+          3
+        ]
+      }
+    ],
+    "elapsed_seconds": 6.8494100999087095,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_cross_asset_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.00011864861894664999
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.00011796905031446255
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.00011484835623521226
+      }
+    ],
+    "elapsed_seconds": 0.08908360009081662,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_ar_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.00011285145754003603
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.00011284724135572127
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.00011283898206939692
+      }
+    ],
+    "elapsed_seconds": 0.1289268999826163,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_boosted_trees": {
+    "chosen": {
+      "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.00011630558078253875
+      },
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=15, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.0001216582465532772
+      }
+    ],
+    "elapsed_seconds": 2.1212953000795096,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_historical_mean": {
+    "chosen": {
+      "kind": "historical_mean",
+      "validation_training_mean": 0.00031004873866886354,
+      "final_training_mean": 0.0002728812172815493
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.0013781001325696707,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_lstm": {
+    "chosen": {
+      "parameters": {
+        "hidden": 16,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 6,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0001134198745604769,
+        "best_epochs": [
+          4,
+          8
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011401972347158091,
+        "best_epochs": [
+          3,
+          3
+        ]
+      }
+    ],
+    "elapsed_seconds": 8.322282599983737,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_mlp": {
+    "chosen": {
+      "parameters": {
+        "hidden": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 5,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011288701323696657,
+        "best_epochs": [
+          5,
+          11
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.00011236193454131871,
+        "best_epochs": [
+          4,
+          7
+        ]
+      }
+    ],
+    "elapsed_seconds": 15.025239800103009,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_momentum": {
+    "chosen": {
+      "kind": "momentum",
+      "validation_training_mean": 0.00031004873866886354,
+      "final_training_mean": 0.0002728812172815493
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.0029490001033991575,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.00011515928503590205
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.0001149918581410335
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.00011372159360144249
+      }
+    ],
+    "elapsed_seconds": 0.048203299986198545,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h1_slv_zero": {
+    "chosen": {
+      "kind": "zero",
+      "validation_training_mean": 0.00031004873866886354,
+      "final_training_mean": 0.0002728812172815493
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.0041293001268059015,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_cross_asset_boosted_trees": {
+    "chosen": {
+      "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.0007985701714549362
+      },
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=15, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.0008974336381925755
+      }
+    ],
+    "elapsed_seconds": 2.42961909994483,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_cross_asset_lstm": {
+    "chosen": {
+      "parameters": {
+        "hidden": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 2,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006588672257729876,
+        "best_epochs": [
+          1,
+          4
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006344413687429189,
+        "best_epochs": [
+          3,
+          1
+        ]
+      }
+    ],
+    "elapsed_seconds": 7.2579206000082195,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_cross_asset_mlp": {
+    "chosen": {
+      "parameters": {
+        "hidden": 16,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 4,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006304672196522469,
+        "best_epochs": [
+          6,
+          2
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.000637025159599854,
+        "best_epochs": [
+          6,
+          2
+        ]
+      }
+    ],
+    "elapsed_seconds": 6.586009299848229,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_cross_asset_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume",
+        "gld_return_1",
+        "gld_return_5",
+        "gld_return_20",
+        "gld_volatility_20",
+        "slv_gld_corr_60",
+        "spy_return_1",
+        "spy_return_5",
+        "spy_return_20",
+        "spy_volatility_20",
+        "slv_spy_corr_60",
+        "uup_return_1",
+        "uup_return_5",
+        "uup_return_20",
+        "uup_volatility_20",
+        "slv_uup_corr_60",
+        "silver_gold_return_difference_20"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.0006727295894726518
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.0006666262924571941
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.0006437523622228868
+      }
+    ],
+    "elapsed_seconds": 0.08099899999797344,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_ar_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.0006286043956574769
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.000628553599606284
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.0006282836840690033
+      }
+    ],
+    "elapsed_seconds": 0.06264710007235408,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_boosted_trees": {
+    "chosen": {
+      "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=7, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.0007134219104702079
+      },
+      {
+        "parameters": "HistGradientBoostingRegressor(early_stopping=False, l2_regularization=10,\n                              learning_rate=0.04, max_iter=150,\n                              max_leaf_nodes=15, min_samples_leaf=80,\n                              random_state=7)",
+        "validation_mse": 0.000792681728885814
+      }
+    ],
+    "elapsed_seconds": 2.0872070000041276,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_historical_mean": {
+    "chosen": {
+      "kind": "historical_mean",
+      "validation_training_mean": 0.0015795536526834414,
+      "final_training_mean": 0.0013774828983496871
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.004743000026792288,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_lstm": {
+    "chosen": {
+      "parameters": {
+        "hidden": 16,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 2,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006358483306310148,
+        "best_epochs": [
+          3,
+          1
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006406756497824148,
+        "best_epochs": [
+          3,
+          1
+        ]
+      }
+    ],
+    "elapsed_seconds": 7.210360600147396,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_mlp": {
+    "chosen": {
+      "parameters": {
+        "hidden": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.001
+      },
+      "refit_epochs": 3,
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ],
+      "device": "cuda",
+      "seeds": [
+        7,
+        23
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": {
+          "hidden": 16,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006293716668908217,
+        "best_epochs": [
+          6,
+          6
+        ]
+      },
+      {
+        "parameters": {
+          "hidden": 32,
+          "dropout": 0.2,
+          "learning_rate": 0.001
+        },
+        "validation_mse": 0.0006275379083148309,
+        "best_epochs": [
+          4,
+          3
+        ]
+      }
+    ],
+    "elapsed_seconds": 5.818180000176653,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_momentum": {
+    "chosen": {
+      "kind": "momentum",
+      "validation_training_mean": 0.0015795536526834414,
+      "final_training_mean": 0.0013774828983496871
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.006773500004783273,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_ridge": {
+    "chosen": {
+      "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+      "features": [
+        "slv_return_lag_0",
+        "slv_return_lag_1",
+        "slv_return_lag_2",
+        "slv_return_lag_3",
+        "slv_return_lag_4",
+        "slv_return_lag_5",
+        "slv_return_lag_6",
+        "slv_return_lag_7",
+        "slv_return_lag_8",
+        "slv_return_lag_9",
+        "slv_momentum_5",
+        "slv_volatility_5",
+        "slv_ma_distance_5",
+        "slv_momentum_10",
+        "slv_volatility_10",
+        "slv_ma_distance_10",
+        "slv_momentum_20",
+        "slv_volatility_20",
+        "slv_ma_distance_20",
+        "slv_momentum_60",
+        "slv_volatility_60",
+        "slv_ma_distance_60",
+        "slv_intraday_return",
+        "slv_overnight_return",
+        "slv_range",
+        "slv_close_location",
+        "slv_volume_change",
+        "slv_relative_volume"
+      ]
+    },
+    "candidates": [
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1))])",
+        "validation_mse": 0.0006438153258898544
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=100))])",
+        "validation_mse": 0.0006426665204691633
+      },
+      {
+        "parameters": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('ridge', Ridge(alpha=1000))])",
+        "validation_mse": 0.0006340619341884786
+      }
+    ],
+    "elapsed_seconds": 0.07036270014941692,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  },
+  "h5_slv_zero": {
+    "chosen": {
+      "kind": "zero",
+      "validation_training_mean": 0.0015795536526834414,
+      "final_training_mean": 0.0013774828983496871
+    },
+    "candidates": [],
+    "elapsed_seconds": 0.0034228002186864614,
+    "selection_rule": "Minimum validation forecast MSE; fixed zero trading threshold"
+  }
+}

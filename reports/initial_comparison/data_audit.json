@@ -1,0 +1,22 @@
+{
+  "SLV": {
+    "pre_lockbox_rows": 4449,
+    "excluded_noncommon_dates": 210
+  },
+  "GLD": {
+    "pre_lockbox_rows": 4449,
+    "excluded_noncommon_dates": 210
+  },
+  "SPY": {
+    "pre_lockbox_rows": 4449,
+    "excluded_noncommon_dates": 210
+  },
+  "UUP": {
+    "pre_lockbox_rows": 4239,
+    "excluded_noncommon_dates": 0
+  },
+  "common_start": "2007-03-01",
+  "common_end": "2023-12-29",
+  "common_sessions": 4239,
+  "missing_data_policy": "Intersection of trading dates; no forward/backward filling"
+}

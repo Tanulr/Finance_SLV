@@ -1,0 +1,42 @@
+{
+  "1": {
+    "train": {
+      "rows": 2398,
+      "first_signal_date": "2007-06-22",
+      "last_signal_date": "2016-12-28",
+      "last_label_exit": "2016-12-30"
+    },
+    "validation": {
+      "rows": 752,
+      "first_signal_date": "2017-01-03",
+      "last_signal_date": "2019-12-27",
+      "last_label_exit": "2019-12-31"
+    },
+    "diagnostic": {
+      "rows": 1000,
+      "first_signal_date": "2020-01-02",
+      "last_signal_date": "2023-12-20",
+      "last_label_exit": "2023-12-22"
+    }
+  },
+  "5": {
+    "train": {
+      "rows": 2394,
+      "first_signal_date": "2007-06-22",
+      "last_signal_date": "2016-12-21",
+      "last_label_exit": "2016-12-30"
+    },
+    "validation": {
+      "rows": 748,
+      "first_signal_date": "2017-01-03",
+      "last_signal_date": "2019-12-20",
+      "last_label_exit": "2019-12-31"
+    },
+    "diagnostic": {
+      "rows": 1000,
+      "first_signal_date": "2020-01-02",
+      "last_signal_date": "2023-12-20",
+      "last_label_exit": "2023-12-29"
+    }
+  }
+}
