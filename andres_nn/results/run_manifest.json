@@ -1,0 +1,31 @@
+{
+  "git_commit": "397d6add2664e3ea233b2b7cc93fb484971d45d1",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "data_sha256": "0014fd15d6bd47ccf6d82ff2304de6296c8ff905f06a45dfce567bc61162cc42",
+  "args": {
+    "device": "auto",
+    "seeds": 3,
+    "max_epochs": 30,
+    "models": [
+      "dlinear",
+      "gru"
+    ],
+    "outdir": "andres_nn/results",
+    "raw": "andres_nn/data/raw",
+    "processed": "andres_nn/data/processed",
+    "refresh": false,
+    "skip_nn": false
+  },
+  "device": "cpu",
+  "trials": 56,
+  "bonferroni_bar": 0.0008928571428571429,
+  "selected_config": [
+    "D all",
+    "gru",
+    "long-only"
+  ],
+  "elapsed_minutes": 20.6,
+  "torch": "2.15.0+cu132"
+}

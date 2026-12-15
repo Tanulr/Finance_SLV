@@ -1,0 +1,29 @@
+{
+  "constants": {
+    "spx_q05": -0.019663167532675208,
+    "vix_q75": 23.209999084472656,
+    "vix_q25": 13.960000038146973
+  },
+  "n_rows": 4197,
+  "first": "2007-05-01",
+  "last": "2023-12-29",
+  "n_features": 53,
+  "dropped_features": [
+    "log_ret",
+    "dist_52w_high",
+    "gsr",
+    "copper_gold_ratio"
+  ],
+  "periods": {
+    "train_end": "2016-12-31",
+    "validation": [
+      "2017-01-01",
+      "2019-12-31"
+    ],
+    "walk_forward": [
+      "2020-01-01",
+      "2023-12-31"
+    ],
+    "sealed_from": "2024-01-01"
+  }
+}

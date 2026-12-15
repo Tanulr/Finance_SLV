@@ -1,0 +1,7 @@
+period,forecast,n,spearman_vs_next5d_vol,rmse_log
+validation,realized21,754,0.0275,0.4868
+validation,ewma,754,0.0502,0.4776
+validation,garch,754,0.0688,0.5412
+walk_forward,realized21,1001,0.2459,0.5157
+walk_forward,ewma,1001,0.276,0.5021
+walk_forward,garch,1001,0.2611,0.5019

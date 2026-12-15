@@ -1,0 +1,5 @@
+q,asset,b1,z_b1,b1_plus_b2,z_total,verdict
+0.05,SLV,0.3043,5.1144,0.2874,2.8247,"no haven (total>0, significant)"
+0.05,GLD,0.036,1.0067,-0.0359,-0.4989,total effect not different from zero
+0.01,SLV,0.3356,6.6709,0.1457,0.8553,total effect not different from zero
+0.01,GLD,0.0409,1.286,-0.1197,-1.0209,total effect not different from zero
