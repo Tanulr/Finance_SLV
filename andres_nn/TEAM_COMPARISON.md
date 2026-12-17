@@ -6,7 +6,7 @@ Branches read (read-only, nothing was changed there): `main` (README only), `slv
 
 ## Design side by side
 
-| | `andres_nn` (this folder) | `slv-neural-network` (Tanul) | `hmm_model` (jessp60) | `pairs_algo` (Nick, jessp60) |
+| | `andres_nn` (this folder) | `slv-neural-network` (Andres + Thanushree, per its README) | `hmm_model` (jessp60) | `pairs_algo` (Nick, jessp60) |
 |---|---|---|---|---|
 | Train | 2006/07 to 2016-12-31 | 2007 to 2016-12-31 | 2006 to 2016-12-31 | 2015-01-01 to 2019-12-31 |
 | Validation | 2017-2019 | 2017-2019 | 2017-2019 | none |
@@ -29,8 +29,10 @@ Branches read (read-only, nothing was changed there): `main` (README only), `slv
    data is no longer untouched for that strategy.
 2. **`andres_nn` and `slv-neural-network` share the same design** (splits, open-to-open execution, 5 bps), so they can be
    compared directly. Buy-and-hold SLV 2020-2023 agrees across both: CAGR 6.3% here vs 7.31% there, annualized volatility
-   32.7% in both (small differences come from data cleaning and the exact first/last day). That branch's 24 experiments
-   are the `PRIOR_TRIALS = 24` already counted in this folder's Bonferroni bar.
+   32.7% in both (small differences come from data cleaning and the exact first/last day). This folder's Bonferroni bar
+   counts `PRIOR_TRIALS = 24`, which the code describes as an estimate of the variants tried in "the first notebook"
+   (`engine.py` says it was ported from a Colab notebook). That number matches the 24 experiments of `slv-neural-network`,
+   but nothing in the code says they are the same experiments; confirm before writing so in the report.
 3. **Both neural-network pipelines found no reliable edge.** There, the validation-selected MLP lost to buy-and-hold in
    2020-2023. Here, the validation-selected GRU had a walk-forward Sharpe of 0.13 against 0.35 for buy-and-hold, and no
    strategy passed the multiple-testing bar.
