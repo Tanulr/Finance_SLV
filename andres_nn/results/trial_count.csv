@@ -1,0 +1,10 @@
+family,configurations counted
+"prior runs (earlier notebook, estimate)",24
+"baselines with a signal (SMA 50/200, persistence)",2
+E2 rules S1-S5,5
+E3 grid (groups x models x sizings),40
+E3 leave-one-block-out ablation,3
+E3 meta-labeling (4 models),4
+E4 vol sizing (7 strategies),7
+"combination layer (C1, C2, C4, C5; C3 = E4 row)",4
+TOTAL,89

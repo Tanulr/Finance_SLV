@@ -1,0 +1,9 @@
+claim,verdict in our data (2007-2019),evidence
+Gold is a hedge against stocks (uncorrelated or negative on average),holds,"GLD b1=0.036, z=1.01"
+Gold is a safe haven on the worst 5% / 1% S&P days,holds,tail beta -0.036 (z=-0.50) / -0.120 (z=-1.02)
+Silver is a hedge against stocks,does not hold,"SLV b1=0.304, z=5.11"
+Silver is a safe haven on the worst 5% S&P days,does not hold,"tail beta 0.287, z=2.82"
+Silver is a safe haven on the worst 1% S&P days,inconclusive (not significantly positive; small sample),"tail beta 0.146, z=0.86"
+H1: silver's relation to stocks changes with the VIX regime,"inconclusive (direction as expected, not significant)","corr low/mid/high = 0.10/0.18/0.23; extra beta high z=-0.84, low z=-0.98"
+H1: silver does not behave like gold in stress,holds,5% tail z: SLV 2.82 vs GLD -0.50
+"FRL 2026 (unverified): in low VIX, silver positively and gold negatively correlated with the market","silver part holds; gold part does not hold (correlation is about zero, not negative)","low-VIX corr SLV 0.095, GLD 0.002; no recession indicator available"

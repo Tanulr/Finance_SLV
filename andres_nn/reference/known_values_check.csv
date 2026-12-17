@@ -1,0 +1,11 @@
+known_value,where,status,detail
+"Thanu buy-and-hold 2020-2023: mean 12.45%, vol 32.70%, CAGR 7.31%",slv-neural-network ef99e8f reports/initial_comparison/metrics.csv,CONFIRMED,12.45% / 32.70% / 7.31%; our re-run of his code reproduces buy-and-hold exactly.
+"Thanu selected MLP: -5.34% (1-session), 4.56% (5-session)",slv-neural-network ef99e8f reports/initial_comparison/metrics.csv,CONFIRMED in the file; NOT reproduced exactly,"File: -5.34% / 4.56%. Our re-run of the same code (different torch version, CPU) gives -2.97% / 6.21%: the MLP training is not bit-reproducible across environments. The same models were selected."
+"Jessica HMM split TRAIN_END 2018-12-31, VAL_END 2021-12-31, test 2022+",hmm_model 459833f HMM.ipynb,CONFIRMED for 459833f; OUTDATED,"The latest commit 805f0e3 uses TRAIN_END 2016-12-31, VAL_END 2019-12-31, and a test from 2020 that runs to 2026-12-11 (TEST_END defined but unused)."
+HMM best variants Sharpe ~0.93,hmm_model 459833f results/hmm_test_metrics.csv,CONFIRMED in the file; NOT VALID,"0.93 (exp_ret_only) and 0.87 (exp_ret_vt) on 2022-01-04..2026-12-04, which includes the sealed period. Re-run on 2020-2023: see Table A/B."
+HMM buy-and-hold ~21.5% mean / 38.5% vol,hmm_model 459833f results/hmm_test_metrics.csv,CONFIRMED in the file; NOT VALID,21.49% / 38.55% on 2022-2026 (includes sealed period).
+"Nick pairs start 2015-01-01, test from 2023-01-01",pairs_algo 7e15f4f pairs.ipynb,CONFIRMED for 7e15f4f; OUTDATED,Latest 223ff87 tests 2020-01-01..2023-12-29.
+Nick cointegration p = 0.1764,pairs_algo 7e15f4f pairs.ipynb output,CONFIRMED for 7e15f4f; OUTDATED,Latest 223ff87 (training 2015-2019): p = 0.2912; our re-run gives 0.2912.
+"Nick pairs -8.63%, trend 73.48% vs buy-and-hold 83.65%",pairs_algo 7e15f4f pairs.ipynb output,CONFIRMED for 7e15f4f; NOT VALID,Cumulative returns on 2023-01-03..2026-11-18 (includes sealed period). Latest 223ff87: -12.93% / 26.17% / 28.38% on 2020-2023.
+hmm_model downloads SLV with no end date (used sealed period),hmm_model 805f0e3 HMM.ipynb,CONFIRMED,"yf.download(ticker, start=start) with no end; outputs run to 2026-12-11; trades at the signal close."
+pairs_algo has no trading costs,pairs_algo 223ff87 pairs.ipynb,CONFIRMED,We add 5 bps per unit of turnover on both legs in Table A.

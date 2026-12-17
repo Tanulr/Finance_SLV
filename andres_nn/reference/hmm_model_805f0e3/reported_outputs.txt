@@ -1,0 +1,200 @@
+Text outputs saved in HMM.ipynb at 805f0e3 (aggregate numbers only; images and data dumps omitted).
+WARNING: these outputs cover a test window 2020-01-02 to 2026-12-11, i.e. they INCLUDE the sealed 2024+ period. Not valid for our comparison.
+
+----- cell 5 output: OMITTED (contains daily rows dated 2024 or later) -----
+
+----- cell 7 output: OMITTED (contains daily rows dated 2024 or later) -----
+
+----- cell 9 output -----
+Train: 2006-07-26 to 2016-12-30  (2628 days)
+Valid: 2017-01-04 to 2019-12-31  (753 days)
+Test : 2020-01-02 to 2026-12-11  (1746 days)
+
+----- cell 15 output -----
+Chosen: n_states=3, MA=100, threshold=0.8
+
+----- cell 15 output -----
+    n_states   ma  threshold  val_sharpe  val_ann_return  val_max_dd  \
+13         3  100        0.8      -0.097          -0.012       -0.27   
+4          2  100        0.9      -0.108          -0.012       -0.27   
+12         3  100        0.7      -0.112          -0.014       -0.27   
+11         3  100        0.6      -0.195          -0.024       -0.27   
+10         3  100        0.5      -0.198          -0.024       -0.27   
+14         3  100        0.9      -0.218          -0.026       -0.27   
+1          2  100        0.6      -0.231          -0.027       -0.27   
+0          2  100        0.5      -0.231          -0.027       -0.27   
+2          2  100        0.7      -0.231          -0.027       -0.27   
+3          2  100        0.8      -0.252          -0.029       -0.27   
+
+    time_in_market  
+13           0.424  
+4            0.404  
+12           0.426  
+11           0.428  
+10           0.429  
+14           0.417  
+1            0.406  
+0            0.406  
+2            0.406  
+3            0.405
+
+----- cell 17 output -----
+OK: filtered probabilities use past data only.
+
+----- cell 19 output -----
+Transition matrix:
+        0      1      2
+0  0.984  0.016  0.000
+1  0.017  0.971  0.012
+2  0.000  0.029  0.971
+
+----- cell 19 output -----
+       days  ann_mean_return  ann_volatility        label
+state                                                    
+0      1359           -0.069           0.175  calm/normal
+1      1382            0.279           0.285  calm/normal
+2       640           -0.300           0.513    turbulent
+
+----- cell 21 output -----
+                    Mean daily return Std daily return Annualized return  \
+HMM regime + trend              0.02%            1.10%             4.04%   
+MA(100) trend only              0.03%            1.94%             8.58%   
+MA 50/200 crossover             0.05%            2.09%            13.35%   
+Buy and hold                    0.08%            2.39%            19.66%   
+
+                    Annualized std    CAGR Sharpe (rf=0) Cumulative return  \
+HMM regime + trend          17.52%   2.54%          0.23            18.94%   
+MA(100) trend only          30.75%   3.75%          0.28            29.00%   
+MA 50/200 crossover         33.21%   7.95%          0.40            69.83%   
+Buy and hold                37.96%  13.05%          0.52           133.79%   
+
+                    Max drawdown Time in market  Trades  
+HMM regime + trend       -37.40%         39.18%      91  
+MA(100) trend only       -55.39%         57.22%      95  
+MA 50/200 crossover      -50.97%         65.86%      11  
+Buy and hold             -65.11%        100.00%       0
+
+----- cell 22 output -----
+    n_states          mode     ma  param  val_sharpe  val_max_dd  avg_position
+18         2  exp_ret_only    NaN    NaN       0.345       -0.25         0.965
+21         2    exp_ret_vt    NaN    0.3       0.344       -0.25         0.965
+25         3        binary  100.0    0.8      -0.097       -0.27         0.424
+32         3        scaled  100.0    0.0      -0.187       -0.27         0.426
+16         2       exp_ret  100.0    NaN      -0.231       -0.27         0.406
+
+----- cell 22 output -----
+                               Mean daily return  Std daily return  \
+HMM regime + trend                        0.0002            0.0110   
+MA(100) trend only                        0.0003            0.0194   
+MA 50/200 crossover                       0.0005            0.0209   
+Buy and hold                              0.0008            0.0239   
+HMM exp_ret_only (val-chosen)             0.0003            0.0118   
+HMM exp_ret_vt (val-chosen)               0.0003            0.0118   
+HMM binary (val-chosen)                   0.0002            0.0110   
+HMM scaled (val-chosen)                   0.0002            0.0112   
+HMM exp_ret (val-chosen)                 -0.0000            0.0082   
+
+                               Annualized return  Annualized std    CAGR  \
+HMM regime + trend                        0.0404          0.1752  0.0254   
+MA(100) trend only                        0.0858          0.3075  0.0375   
+MA 50/200 crossover                       0.1335          0.3321  0.0795   
+Buy and hold                              0.1966          0.3796  0.1305   
+HMM exp_ret_only (val-chosen)             0.0854          0.1869  0.0703   
+HMM exp_ret_vt (val-chosen)               0.0855          0.1867  0.0705   
+HMM binary (val-chosen)                   0.0404          0.1752  0.0254   
+HMM scaled (val-chosen)                   0.0413          0.1772  0.0259   
+HMM exp_ret (val-chosen)                 -0.0019          0.1296 -0.0103   
+
+                               Sharpe (rf=0)  Cumulative return  Max drawdown  \
+HMM regime + trend                    0.2306             0.1894       -0.3740   
+MA(100) trend only                    0.2789             0.2900       -0.5539   
+MA 50/200 crossover                   0.4019             0.6983       -0.5097   
+Buy and hold                          0.5177             1.3379       -0.6511   
+HMM exp_ret_only (val-chosen)         0.4570             0.6010       -0.4138   
+HMM exp_ret_vt (val-chosen)           0.4581             0.6030       -0.4120   
+HMM binary (val-chosen)               0.2306             0.1894       -0.3740   
+HMM scaled (val-chosen)               0.2330             0.1939       -0.3760   
+HMM exp_ret (val-chosen)             -0.0148            -0.0690       -0.3991   
+
+                               Time in market  Avg position  Trades  
+HMM regime + trend                     0.3918        0.3918      91  
+MA(100) trend only                     0.5722        0.5722      95  
+MA 50/200 crossover                    0.6586        0.6586      11  
+Buy and hold                           1.0000        1.0000       0  
+HMM exp_ret_only (val-chosen)          0.5361        0.5361      31  
+HMM exp_ret_vt (val-chosen)            0.5361        0.5356      31  
+HMM binary (val-chosen)                0.3918        0.3918      91  
+HMM scaled (val-chosen)                0.5309        0.3999     151  
+HMM exp_ret (val-chosen)               0.2658        0.2658      61
+
+----- cell 23 output -----
+target 0.15: validation Sharpe -0.28
+target 0.20: validation Sharpe -0.18
+target 0.25: validation Sharpe -0.18
+target 0.30: validation Sharpe -0.21
+
+----- cell 24 output -----
+                               Annualized return  Annualized std  \
+Train      Trend + vol target              0.055           0.136   
+           Buy and hold                    0.086           0.335   
+Validation Trend + vol target             -0.018           0.100   
+           Buy and hold                    0.038           0.173   
+Test       Trend + vol target              0.068           0.162   
+           Buy and hold                    0.197           0.380   
+
+                               Sharpe (rf=0)  Max drawdown  
+Train      Trend + vol target          0.403        -0.394  
+           Buy and hold                0.257        -0.724  
+Validation Trend + vol target         -0.177        -0.237  
+           Buy and hold                0.218        -0.250  
+Test       Trend + vol target          0.422        -0.315  
+           Buy and hold                0.518        -0.651
+
+----- cell 26 output -----
+<Figure size 1100x700 with 2 Axes>
+
+----- cell 27 output -----
+<Figure size 1100x600 with 2 Axes>
+
+----- cell 28 output -----
+<Figure size 1100x700 with 2 Axes>
+
+----- cell 30 output -----
+Saved to /content/results
+
+----- cell 32 output -----
+                               Expected daily return  Daily std  \
+Buy and hold                                  0.0008     0.0239   
+HMM exp_ret_vt (val-chosen)                   0.0003     0.0118   
+HMM exp_ret_only (val-chosen)                 0.0003     0.0118   
+Trend + vol target                            0.0003     0.0102   
+MA 50/200 crossover                           0.0005     0.0209   
+MA(100) trend only                            0.0003     0.0194   
+HMM scaled (val-chosen)                       0.0002     0.0112   
+HMM regime + trend                            0.0002     0.0110   
+HMM exp_ret (val-chosen)                     -0.0000     0.0082   
+
+                               Expected annual return  Annual std  \
+Buy and hold                                   0.1966      0.3796   
+HMM exp_ret_vt (val-chosen)                    0.0855      0.1867   
+HMM exp_ret_only (val-chosen)                  0.0854      0.1869   
+Trend + vol target                             0.0685      0.1622   
+MA 50/200 crossover                            0.1335      0.3321   
+MA(100) trend only                             0.0858      0.3075   
+HMM scaled (val-chosen)                        0.0413      0.1772   
+HMM regime + trend                             0.0404      0.1752   
+HMM exp_ret (val-chosen)                      -0.0019      0.1296   
+
+                               Sharpe (rf=0)  Max drawdown  
+Buy and hold                          0.5177       -0.6511  
+HMM exp_ret_vt (val-chosen)           0.4581       -0.4120  
+HMM exp_ret_only (val-chosen)         0.4570       -0.4138  
+Trend + vol target                    0.4221       -0.3151  
+MA 50/200 crossover                   0.4019       -0.5097  
+MA(100) trend only                    0.2789       -0.5539  
+HMM scaled (val-chosen)               0.2330       -0.3760  
+HMM regime + trend                    0.2306       -0.3740  
+HMM exp_ret (val-chosen)             -0.0148       -0.3991
+
+----- cell 32 output -----
+<Figure size 900x600 with 1 Axes>

@@ -1,0 +1,17 @@
+owner,branch,commit,file,strategy,metric,value,window,notes
+Thanu + Andres (stage 1),slv-neural-network,ef99e8f,reports/initial_comparison/metrics.csv,buy and hold,annualized mean,0.12451651454336322,2020-01-06..2023-12-22 (1000 sessions),"next open, 5 bps; same split as ours"
+Thanu + Andres (stage 1),slv-neural-network,ef99e8f,reports/initial_comparison/metrics.csv,buy and hold,annualized std,0.3269679448531948,2020-01-06..2023-12-22,
+Thanu + Andres (stage 1),slv-neural-network,ef99e8f,reports/initial_comparison/metrics.csv,buy and hold,CAGR,0.07311190766832842,2020-01-06..2023-12-22,
+Thanu + Andres (stage 1),slv-neural-network,ef99e8f,reports/initial_comparison/metrics.csv,"slv MLP, 1-session",annualized mean,-0.053449,2020-01-06..2023-12-22,validation-selected
+Thanu + Andres (stage 1),slv-neural-network,ef99e8f,reports/initial_comparison/metrics.csv,"slv MLP, 5-session",annualized mean,0.045608,2020-01-06..2023-12-22,validation-selected
+Jessica + Michael (HMM),hmm_model,805f0e3,HMM.ipynb saved outputs (reference/hmm_model_805f0e3/reported_outputs.txt),HMM regime + trend,annualized return / Sharpe,4.04% / 0.23,test 2020-01-02..2026-12-11,INCLUDES sealed 2024+; trades at signal close; 5 bps
+Jessica + Michael (HMM),hmm_model,805f0e3,HMM.ipynb saved outputs,buy and hold,annualized return / std / Sharpe,19.66% / 37.96% / 0.52,test 2020-01-02..2026-12-11,INCLUDES sealed 2024+
+Jessica + Michael (HMM),hmm_model,805f0e3,HMM.ipynb saved outputs,Trend + vol target,test Sharpe,0.422,test 2020-01-02..2026-12-11,INCLUDES sealed 2024+
+Jessica + Michael (HMM),hmm_model,459833f,results/hmm_test_metrics.csv (identical at 805f0e3),HMM exp_ret_only (val-chosen),annualized return / Sharpe,19.35% / 0.93,test 2022-01-04..2026-12-04,"old split (train<=2018, val 2019-2021); INCLUDES sealed 2024+"
+Jessica + Michael (HMM),hmm_model,459833f,results/hmm_test_metrics.csv,HMM exp_ret_vt (val-chosen),annualized return / Sharpe,10.83% / 0.87,test 2022-01-04..2026-12-04,old split; INCLUDES sealed 2024+
+Jessica + Michael (HMM),hmm_model,459833f,results/hmm_test_metrics.csv,buy and hold,annualized return / std / Sharpe,21.49% / 38.55% / 0.56,test 2022-01-04..2026-12-04,old split; INCLUDES sealed 2024+
+Nick (pairs),pairs_algo,223ff87,pairs.ipynb saved outputs (reference/pairs_algo_223ff87/reported_outputs.txt),SLV/GLD pairs (z = 2),ann. return / ann. std / cumulative / max DD,-2.96% / 10.04% / -12.93% / -23.28%,test 2020-01-01..2023-12-29,no costs
+Nick (pairs),pairs_algo,223ff87,pairs.ipynb saved outputs,SLV buy and hold,ann. return / ann. std / cumulative / max DD,11.64% / 32.65% / 28.38% / -40.96%,test 2020-01-01..2023-12-29,open-to-open
+Nick (pairs),pairs_algo,223ff87,pairs.ipynb saved outputs,SMA 20/50 trend,ann. return / ann. std / cumulative / max DD,8.64% / 23.75% / 26.17% / -34.61%,test 2020-01-01..2023-12-29,no costs; invested 51.3%
+Nick (pairs),pairs_algo,223ff87,pairs.ipynb saved outputs,Engle-Granger cointegration,p-value,0.2912,training 2015-2019,not cointegrated at 5%
+Nick (pairs),pairs_algo,7e15f4f,pairs.ipynb saved outputs (reference/pairs_algo_7e15f4f/reported_outputs.txt),pairs / trend / SLV,cumulative return,-8.63% / 73.48% / 83.65%,test 2023-01-03..2026-11-18,INCLUDES sealed 2024+; no costs; cointegration p 0.1764

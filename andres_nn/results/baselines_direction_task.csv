@@ -1,0 +1,3 @@
+period,share_up_days,always_up_accuracy,always_up_auc,persistence_accuracy,persistence_auc
+validation,0.5172413793103449,0.5172413793103449,0.5,0.47214854111405835,0.4649337841645534
+walk_forward,0.535,0.535,0.5,0.495,0.5003517234448799

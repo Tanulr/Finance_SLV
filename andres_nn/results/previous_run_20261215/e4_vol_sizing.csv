@@ -1,0 +1,15 @@
+period,strategy,ann_mean,ann_std,sharpe,cagr,max_dd,total_return,avg_abs_pos,p_timing,beats_bh_sharpe,significant
+validation,"NN signal, no vol sizing",0.0171,0.0898,0.1905,0.0132,-0.1789,0.0399,0.3037,0.3146,False,False
+validation,buy and hold x vol-size (realized21),0.0357,0.1488,0.24,0.025,-0.2351,0.0765,0.8905,0.4691,False,False
+validation,NN signal x vol-size (realized21),0.0244,0.0776,0.3149,0.0217,-0.1554,0.0662,0.2693,0.2289,True,False
+validation,buy and hold x vol-size (ewma),0.0377,0.1475,0.2558,0.0272,-0.2373,0.0837,0.8889,0.3806,True,False
+validation,NN signal x vol-size (ewma),0.0226,0.078,0.2896,0.0197,-0.1555,0.0603,0.27,0.2458,True,False
+validation,buy and hold x vol-size (garch),0.037,0.1272,0.2911,0.0294,-0.1963,0.0905,0.7682,0.2093,True,False
+validation,NN signal x vol-size (garch),0.0205,0.0696,0.295,0.0183,-0.1363,0.0557,0.2401,0.243,True,False
+walk_forward,"NN signal, no vol sizing",0.109,0.2795,0.3899,0.0718,-0.3725,0.3184,0.6809,0.3389,True,False
+walk_forward,buy and hold x vol-size (realized21),0.0182,0.178,0.1025,0.0023,-0.2671,0.0094,0.5643,0.9532,False,False
+walk_forward,NN signal x vol-size (realized21),0.0602,0.1465,0.411,0.0507,-0.2058,0.2178,0.3761,0.2682,True,False
+walk_forward,buy and hold x vol-size (ewma),0.0164,0.1707,0.0961,0.0018,-0.2659,0.0071,0.5481,0.9771,False,False
+walk_forward,NN signal x vol-size (ewma),0.0459,0.141,0.3254,0.0366,-0.2125,0.1538,0.3642,0.4085,False,False
+walk_forward,buy and hold x vol-size (garch),0.0217,0.1657,0.1309,0.008,-0.2554,0.0321,0.5312,0.9688,False,False
+walk_forward,NN signal x vol-size (garch),0.0484,0.1383,0.3496,0.0395,-0.2038,0.167,0.3551,0.3753,False,False

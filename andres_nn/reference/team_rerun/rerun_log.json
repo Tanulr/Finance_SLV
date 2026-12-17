@@ -1,0 +1,54 @@
+{
+  "commits": {
+    "slv-neural-network": "ef99e8f",
+    "hmm_model": "805f0e3",
+    "pairs_algo": "223ff87"
+  },
+  "sealed_from": "2024-01-01",
+  "started_utc": "2026-12-17T18:06:57.252478+00:00",
+  "pairs_coint_p": 0.29120854422390907,
+  "pairs_status": "ok",
+  "hmm_minutes": 0.3,
+  "hmm_choice": {
+    "n_states": 3,
+    "ma": 100,
+    "threshold": 0.8,
+    "target_vol": 0.2,
+    "test_first": "2020-01-02",
+    "test_last": "2023-12-29"
+  },
+  "hmm_status": "ok",
+  "thanu_original_config": {
+    "start": "2006-04-28",
+    "end_exclusive": "2026-12-04",
+    "lockbox_start": "2024-01-01",
+    "models": [
+      "zero",
+      "historical_mean",
+      "momentum",
+      "ar_ridge",
+      "ridge",
+      "boosted_trees",
+      "mlp",
+      "lstm"
+    ],
+    "seeds": [
+      7,
+      23
+    ]
+  },
+  "thanu_minutes": 1.3,
+  "thanu_selected": [
+    {
+      "horizon": 1,
+      "feature_set": "slv",
+      "model": "mlp"
+    },
+    {
+      "horizon": 5,
+      "feature_set": "slv",
+      "model": "mlp"
+    }
+  ],
+  "thanu_status": "ok"
+}

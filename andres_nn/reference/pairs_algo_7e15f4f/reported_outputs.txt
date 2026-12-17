@@ -1,0 +1,112 @@
+Text outputs saved in pairs.ipynb at 7e15f4f (aggregate numbers only).
+WARNING: window START 2015-01-01, TEST_START 2023-01-01, END 2026-11-18, i.e. INCLUDES the sealed 2024+ period. Not valid for our comparison.
+
+----- cell 4 output -----
+2,988 common observations. Dropped 0 incomplete rows.
+
+----- cell 4 output -----
+            SLV_open    GLD_open  SLV_close   GLD_close
+Date                                                   
+2015-01-02     14.96  112.489998      15.11  114.080002
+2015-01-05     15.34  114.779999      15.50  115.800003
+2015-01-06     15.59  116.220001      15.83  117.120003
+2015-01-07     15.70  116.470001      15.85  116.430000
+2015-01-08     15.84  116.449997      15.64  115.940002
+
+----- cell 5 output -----
+<Figure size 1100x400 with 1 Axes>
+
+----- cell 7 output -----
+           Engle–Granger statistic  p-value  5% critical value
+2015–2022                -2.767152  0.17636          -3.339167
+
+----- cell 9 output -----
+<Figure size 1100x600 with 2 Axes>
+
+----- cell 11 output -----
+973 holding periods from 2023-01-03 open through 2026-11-18 open.
+
+----- cell 13 output -----
+                              Pairs strategy SLV buy-and-hold
+Average daily expected return         -0.01%            0.09%
+Annualized expected return            -2.11%           23.52%
+Daily standard deviation               0.42%            2.46%
+Annualized standard deviation          6.72%           38.98%
+Cumulative return                     -8.63%           83.65%
+Maximum drawdown                     -27.70%          -62.36%
+
+----- cell 14 output -----
+<Figure size 1100x400 with 1 Axes>
+
+----- cell 14 output -----
+<Figure size 1100x400 with 1 Axes>
+
+----- cell 16 output -----
+Minimum Z-score: -2.9752664962039055
+Maximum Z-score: 4.002854414622694
+Days Z <= -2: 24
+Days Z >= +2: 92
+Days long SLV: 101
+Days short SLV: 268
+Days in cash: 605
+Percentage of days invested: 37.88501026694045
+Pairs cumulative return: -8.6252343619437 %
+SLV cumulative return: 83.65255296694292 %
+
+----- cell 17 output -----
+count    974.000000
+mean       0.100198
+std        1.288617
+min       -2.975266
+25%       -0.804667
+50%       -0.124286
+75%        0.961818
+max        4.002854
+Name: z, dtype: float64
+
+----- cell 17 output -----
+<Figure size 900x400 with 1 Axes>
+
+----- cell 18 output -----
+                      count      mean       sum
+Position                                       
+Short SLV / Long GLD    268 -0.000641 -0.171808
+Cash                    604  0.000000  0.000000
+Long SLV / Short GLD    101  0.000894  0.090327
+
+Cointegration p-value: 0.17636029343419835
+
+Hedge ratio statistics:
+count    974.000000
+mean       1.305818
+std        0.538023
+min        0.359596
+25%        0.944989
+50%        1.180968
+75%        1.698920
+max        2.279684
+Name: beta, dtype: float64
+
+----- cell 23 output -----
+973 holding periods from 2023-01-03 open through 2026-11-18 open.
+
+----- cell 25 output -----
+                              Trend following SLV buy-and-hold
+Average daily expected return           0.08%            0.09%
+Annualized expected return             19.34%           23.52%
+Daily standard deviation                1.98%            2.46%
+Annualized standard deviation          31.38%           38.98%
+Cumulative return                      73.48%           83.65%
+Maximum drawdown                      -48.52%          -62.36%
+
+----- cell 25 output -----
+Invested for 58.2% of test holding periods.
+
+----- cell 26 output -----
+<Figure size 1100x400 with 1 Axes>
+
+----- cell 26 output -----
+<Figure size 1100x400 with 1 Axes>
+
+----- cell 26 output -----
+<Figure size 1100x400 with 1 Axes>

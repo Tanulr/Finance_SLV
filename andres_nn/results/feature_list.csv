@@ -1,0 +1,54 @@
+feature,block,A,B,C,D,E,reason
+ret,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ret_lag1,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ret_lag2,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ret_lag3,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ret_lag4,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ret_lag5,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_5,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_10,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_21,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_63,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_126,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+mom_252,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ma_ratio_10,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ma_ratio_20,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ma_ratio_50,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ma_ratio_200,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+ma_50_200,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+vol_10,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+vol_21,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+vol_63,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+vol_ratio_10_63,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+rsi_14,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+range_hl,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+overnight_gap,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+volume_z20,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+drawdown_252,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+dist_52w_low,silver core,x,x,x,x,x,"own trend, mean reversion, volatility and volume of SLV"
+GLD_ret,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+GLD_mom_21,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+GOLD_FUT_ret,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+GOLD_FUT_mom_21,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+COPPER_FUT_ret,industrial metals,,,,x,x,silver is partly an industrial metal
+COPPER_FUT_mom_21,industrial metals,,,,x,x,silver is partly an industrial metal
+OIL_ret,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+OIL_mom_21,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+GDX_ret,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+GDX_mom_21,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+USD_ret,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+USD_mom_21,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+SPX_ret,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+SPX_mom_21,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+VIX_level,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+VIX_chg,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+US10Y_chg,"macro (VIX, S&P, USD, rates, oil)",,,x,x,x,VIX: behaviour changes in high volatility; S&P: relation changes with conditions; USD: metals priced in dollars
+gsr_z_126,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+copper_gold_chg_21,industrial metals,,,,x,x,silver is partly an industrial metal
+slv_minus_gld_21,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+slv_minus_gdx_21,gold,,x,,x,x,gold helps predict silver; gold/silver ratio only as a stationary z-score
+bad_n_5,stress / VIX-regime flags,,,,,x,H1/H2: VIX regimes and Baur-Lucey ~15-day stress window (5/10/20 days)
+bad_n_10,stress / VIX-regime flags,,,,,x,H1/H2: VIX regimes and Baur-Lucey ~15-day stress window (5/10/20 days)
+bad_n_20,stress / VIX-regime flags,,,,,x,H1/H2: VIX regimes and Baur-Lucey ~15-day stress window (5/10/20 days)
+vix_high,stress / VIX-regime flags,,,,,x,H1/H2: VIX regimes and Baur-Lucey ~15-day stress window (5/10/20 days)
+vix_low,stress / VIX-regime flags,,,,,x,H1/H2: VIX regimes and Baur-Lucey ~15-day stress window (5/10/20 days)

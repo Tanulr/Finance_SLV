@@ -1,0 +1,80 @@
+{
+  "notebook": "Andres_SLV_NN_final.ipynb",
+  "walk_forward_fits": {
+    "computed": 54,
+    "loaded": 0,
+    "compute_min": 54.47363480329513
+  },
+  "quick": false,
+  "device": "cpu",
+  "config": {
+    "seeds": 3,
+    "max_epochs": 30,
+    "models": [
+      "dlinear",
+      "gru",
+      "nlinear",
+      "lstm"
+    ],
+    "device": "cpu"
+  },
+  "hyperparameters": {
+    "H": "5",
+    "L": "60",
+    "VB": "10",
+    "PT": "1.0",
+    "SL": "1.0",
+    "cost_bps": "5.0",
+    "short_fee": "0.005",
+    "seeds": "3",
+    "max_epochs": "30",
+    "patience": "5",
+    "bs": "128",
+    "refit_days": "63",
+    "thr": "0.5",
+    "k": "4.0",
+    "optimizer": "AdamW(lr=1e-3, weight_decay=1e-2)",
+    "loss": "BCEWithLogits",
+    "grad_clip": "1.0",
+    "dropout": "0.2",
+    "hidden_rnn": "32",
+    "dlinear_kernel": "25",
+    "scaler": "StandardScaler fit on rows before each chunk, clipped to +-5",
+    "validation_inside_fit": "last 15% of purged training samples (gap = 10 days)",
+    "seeds_used": "[0, 1, 2]"
+  },
+  "data_sha256": "0014fd15d6bd47ccf6d82ff2304de6296c8ff905f06a45dfce567bc61162cc42",
+  "code_sha": "8371ce70839c3855",
+  "selected_config": [
+    "D all",
+    "gru",
+    "long-only"
+  ],
+  "best_rule": "S3 long only when VIX high",
+  "best_vol": "NN signal x vol-size (realized21)",
+  "best_combo": "C5 equal-weight ensemble of 4 models",
+  "meta_selected": "meta-label SMA / dlinear",
+  "trials": {
+    "prior runs (earlier notebook, estimate)": 24,
+    "baselines with a signal (SMA 50/200, persistence)": 2,
+    "E2 rules S1-S5": 5,
+    "E3 grid (groups x models x sizings)": 40,
+    "E3 leave-one-block-out ablation": 3,
+    "E3 meta-labeling (4 models)": 4,
+    "E4 vol sizing (7 strategies)": 7,
+    "combination layer (C1, C2, C4, C5; C3 = E4 row)": 4
+  },
+  "n_trials": 89,
+  "bonferroni_bar": 0.0005617977528089888,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0+cu132",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "yfinance": "1.8.0",
+    "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39"
+  },
+  "elapsed_minutes": 54.8
+}
