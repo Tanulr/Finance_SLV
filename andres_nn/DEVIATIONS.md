@@ -96,3 +96,7 @@ from this environment; the notebook uses Andres's summaries for them and says so
   4.9e-05); E2 max |diff| Sharpe 3.6e-05; same validation-selected configuration (D all / gru / long-only).
 - FRED (`fred.stlouisfed.org`) is blocked by this environment's network policy; it was not requested because the package
   already uses ^TNX for the 10-year yield.
+
+## 2026-12-21 - three figures added to the final notebook
+- Added three static figures (presentation only, no new analysis): `results/fig_e3_validation_vs_test.png`, `results/fig_e4_rolling_volatility.png`, `results/fig_team_sharpe_common_window.png`.
+- The notebook was re-executed using the cached walk-forward predictions in `_cache/` from the clean 54.8-minute run (0 fits retrained, 54 loaded). Every result CSV is byte-identical to the previous commit; only the notebook outputs and `run_manifest_final.json` changed. No hypothesis, parameter, split or selection rule changed.
