@@ -69,7 +69,8 @@ Because of these differences, buy-and-hold returns differ slightly between branc
 * `HMM.ipynb`: data loading and cleaning, features (daily log return, 20-day volatility, 60-day return),
   Gaussian HMM fitting (Baum–Welch, 5 random starts), look-ahead check of the filtered probabilities, rule selection
   on validation, test-period back-test, comparison strategies, charts. Saved **with outputs**.
-* `data/slv_daily.csv`: SLV daily adjusted prices from 2006-05-01, the exact file used for the reported results.
+* `slv_daily.csv`: SLV daily adjusted prices from 2006-05-01, the exact file used for the reported results. The file
+  runs to December 2026; the notebook uses data only up to 2023-12-29.
 
 ## How to run
 
@@ -109,14 +110,14 @@ Google Colab:
 %cd Finance_SLV
 ```
 Then open `HMM.ipynb` and choose **Runtime → Run all** (about 2–3 minutes; the first cell installs `hmmlearn` and
-`yfinance`). Running from the cloned folder makes the notebook use the saved `data/slv_daily.csv`.
+`yfinance`). Running from the cloned folder makes the notebook use the saved `slv_daily.csv`.
 
 ## Reproducibility and data
 
 | Branch | Data included? | If missing or to regenerate |
 |---|---|---|
 | `pairs_algo` | Yes: `historical_prices.csv` | Set `REFRESH_DATA = True` in the settings cell to download again from Yahoo Finance. |
-| `hmm_model` | Yes: `data/slv_daily.csv` | Delete the file; the notebook downloads SLV from 2006-05-01 with `yfinance` and saves it again. |
+| `hmm_model` | Yes: `slv_daily.csv` | Delete the file; the notebook downloads SLV from 2006-05-01 with `yfinance` and saves it again. |
 | `andres-nn-experiments` | Processed data yes; raw prices no | The pipeline downloads raw prices automatically (ending before 2024) into `andres_nn/data/raw/` when they are missing. |
 | `slv-neural-network` | No (kept out of Git on purpose) | `scripts/project.py download` downloads SLV, GLD, SPY and UUP and records SHA-256 hashes in `data/raw/manifest.json`. The loader removes 2024+ data before use. |
 
