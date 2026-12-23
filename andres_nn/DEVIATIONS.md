@@ -100,3 +100,8 @@ from this environment; the notebook uses Andres's summaries for them and says so
 ## 2026-12-21 - three figures added to the final notebook
 - Added three static figures (presentation only, no new analysis): `results/fig_e3_validation_vs_test.png`, `results/fig_e4_rolling_volatility.png`, `results/fig_team_sharpe_common_window.png`.
 - The notebook was re-executed using the cached walk-forward predictions in `_cache/` from the clean 54.8-minute run (0 fits retrained, 54 loaded). Every result CSV is byte-identical to the previous commit; only the notebook outputs and `run_manifest_final.json` changed. No hypothesis, parameter, split or selection rule changed.
+
+## 2026-12-23 - raw data committed, single seed, fresh-clone reproduction check
+- `data/raw/slv.csv` and `data/raw/cross.csv` (both end 2023-12-29) are now committed; before, they were git-ignored and a fresh clone re-downloaded from Yahoo.
+- The setup cell seeds Python, NumPy and PyTorch with `SEED = 0` and requests deterministic PyTorch kernels. The per-fit seeds (0, 1, 2) are unchanged, so no result changed.
+- Check: a fresh clone of the branch with no `_cache/` retrained all 54 walk-forward fits from scratch (55.6 min, CPU). All 23 CSVs in `results/` and all 54 cached predictions were byte-identical to the committed ones.
